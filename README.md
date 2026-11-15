@@ -1,6 +1,6 @@
 # Georgios Georgiadis
 
-I'm a Founding Engineer at Medtrans, an early-stage startup building AI-powered speech translation between clinicians and patients in 40+ languages. I build the Python/FastAPI backend: speech-to-text and LLM translation pipelines, live language detection over WebSockets, translation quality checks and GDPR data retention. Our work has been demoed to hospital groups and LMU Munich.
+I'm a Founding Engineer at Curaspeak, an early-stage startup building AI-powered speech translation between clinicians and patients in 40+ languages. I build the Python/FastAPI backend: speech-to-text and LLM translation pipelines, live language detection over WebSockets, translation quality checks and GDPR data retention. Our work has been demoed to hospital groups and LMU Munich.
 
 On the side, I'm building [Career Copilot](https://github.com/GioStack/career-copilot): you save your career info once, and it helps you tailor your CV, summary and cover letter for each job you apply to.
 
