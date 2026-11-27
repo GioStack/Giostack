@@ -1,6 +1,6 @@
 # Georgios Georgiadis
 
-I'm a Founding Engineer at Curaspeak, an early-stage startup building AI-powered speech translation between clinicians and patients in 40+ languages. I build the Python/FastAPI backend: speech-to-text and LLM translation pipelines, live language detection over WebSockets, translation quality checks and GDPR data retention. Our work has been demoed to hospital groups and LMU Munich.
+I'm a Founding Engineer at <a href="https://curaspeak.de/?lang=en"><img src="https://img.shields.io/badge/Curaspeak-13233A?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOC41IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtZGFzaGFycmF5PSI0NS40IDgiIHRyYW5zZm9ybT0icm90YXRlKC0yMCAxMiAxMikiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzIiBmaWxsPSIjNUZCM0IzIi8%2BPC9zdmc%2B" alt="Curaspeak" align="absmiddle"></a>, an early-stage startup building AI-powered speech translation between clinicians and patients in 40+ languages. I build the Python/FastAPI backend: speech-to-text and LLM translation pipelines, live language detection over WebSockets, translation quality checks and GDPR data retention. Our work has been demoed to hospital groups and LMU Munich.
 
 On the side, I'm building [Career Copilot](https://github.com/GioStack/career-copilot): you save your career info once, and it helps you tailor your CV, summary and cover letter for each job you apply to.
 
