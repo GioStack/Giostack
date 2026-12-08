@@ -10,7 +10,7 @@ On the side, I'm building <a href="https://github.com/GioStack/career-copilot"><
 Runs locally with your own LLM key. The API for the whole career vault is done, with 140+ tests and CI. The React frontend has started with the profile page. The tailoring engine comes next.  
 <sub>Python · FastAPI · PostgreSQL · React · TypeScript</sub>
 
-<a href="https://github.com/GioStack/alumni-platform-thesis-case-study"><img src="https://img.shields.io/badge/Alumni_Platform_%E2%86%97-24292F?style=flat-square&logo=github&logoColor=white" alt="Alumni Platform" height="28"></a> <a href="LIVE_URL"><img src="https://img.shields.io/badge/Live_%E2%86%97-2EA043?style=flat-square" alt="Live" height="28"></a><br>
+<a href="https://github.com/GioStack/alumni-platform-thesis-case-study"><img src="https://img.shields.io/badge/Alumni_Platform_%E2%86%97-24292F?style=flat-square&logo=github&logoColor=white" alt="Alumni Platform" height="28"></a> <a href="https://alumni.ece.uowm.gr"><img src="https://img.shields.io/badge/Live_%E2%86%97-2EA043?style=flat-square" alt="Live" height="28"></a><br>
 My diploma thesis (10/10): a social network for my department's graduates, running on the university's servers.  
 <sub>WordPress · PHP · MySQL</sub>
 
